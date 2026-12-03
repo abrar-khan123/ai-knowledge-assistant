@@ -59,7 +59,7 @@ class ChatIn(BaseModel):
     message: str = Field(min_length=1, max_length=8000)
     conversation_id: str | None = None
     document_ids: list[str] | None = None
-    
+
 
 
 class SourceOut(BaseModel):
