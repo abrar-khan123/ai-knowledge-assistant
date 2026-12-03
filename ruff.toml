@@ -1,0 +1,24 @@
+# Ruff configuration for the backend.
+line-length = 130
+target-version = "py311"
+
+[lint]
+select = ["E", "W", "F", "I", "B", "UP", "RUF", "S", "BLE"]
+ignore = [
+  # FastAPI's documented DI pattern is `x = Depends(...)` in argument defaults.
+  "B008",
+  # Broad exception catches at external-boundary code (Argon2 verify, provider
+  # streaming, collection teardown) are deliberate and logged or converted.
+  "BLE001",
+  # Dropping a Chroma collection that may not exist: except-pass is intended.
+  "S110",
+  # These are CONFIG DEFAULTS (overridden by .env in every real deployment),
+  # not hardcoded credentials; S104 is the demo edition's documented bind.
+  "S105",
+  "S104",
+]
+
+[lint.per-file-ignores]
+# Tests: fixtures assert on requests, usernames are synthetic, and conftest.py
+# must set env vars before app imports (documented at the top of the file).
+"backend/tests/*" = ["S101", "S106", "E402"]

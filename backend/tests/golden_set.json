@@ -1,0 +1,25 @@
+{
+  "description": "Golden-set retrieval eval: 20 questions with known answer documents and pages. Target: >= 90% correct citations. Sections start on their own page in the sample PDFs, so the answer page of each question is deterministic.",
+  "questions": [
+    {"q": "How many weeks of paid parental leave does a primary caregiver receive?", "doc": "aurora_employee_handbook.pdf", "page": 2},
+    {"q": "How many days of paid annual leave do full-time employees receive each year?", "doc": "aurora_employee_handbook.pdf", "page": 2},
+    {"q": "What is the annual learning budget for employees?", "doc": "aurora_employee_handbook.pdf", "page": 3},
+    {"q": "On which weekdays are employees expected to work from the office?", "doc": "aurora_employee_handbook.pdf", "page": 1},
+    {"q": "What must employees do if company equipment is lost?", "doc": "aurora_employee_handbook.pdf", "page": 4},
+    {"q": "What is the nightly hotel limit in Europe?", "doc": "aurora_travel_expense_policy.pdf", "page": 2},
+    {"q": "How many days before departure must business travel be booked?", "doc": "aurora_travel_expense_policy.pdf", "page": 1},
+    {"q": "What is the per diem amount for a full travel day?", "doc": "aurora_travel_expense_policy.pdf", "page": 2},
+    {"q": "Within how many days must expense reports be submitted after the trip?", "doc": "aurora_travel_expense_policy.pdf", "page": 4},
+    {"q": "Which cabin class is approved for flights longer than 6 hours?", "doc": "aurora_travel_expense_policy.pdf", "page": 1},
+    {"q": "How much does the Growth plan cost per month?", "doc": "aurora_product_faq.pdf", "page": 2},
+    {"q": "Which databases can Aurora Insights connect to?", "doc": "aurora_product_faq.pdf", "page": 1},
+    {"q": "What is the uptime SLA for Enterprise customers?", "doc": "aurora_product_faq.pdf", "page": 4},
+    {"q": "How long are audit logs retained in Aurora Insights?", "doc": "aurora_product_faq.pdf", "page": 5},
+    {"q": "How long are uploaded files retained after deletion is requested?", "doc": "aurora_product_faq.pdf", "page": 5},
+    {"q": "What is the minimum password length required by the security policy?", "doc": "aurora_security_policy.pdf", "page": 1},
+    {"q": "Within how many hours must a suspected security incident be reported?", "doc": "aurora_security_policy.pdf", "page": 3},
+    {"q": "How often are quarterly access reviews run?", "doc": "aurora_security_policy.pdf", "page": 4},
+    {"q": "Is SMS-based multi-factor authentication accepted?", "doc": "aurora_security_policy.pdf", "page": 1},
+    {"q": "When is the mandatory Security Basics training due during onboarding?", "doc": "aurora_onboarding_checklist.txt", "page": 1}
+  ]
+}

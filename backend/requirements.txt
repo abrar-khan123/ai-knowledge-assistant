@@ -1,0 +1,18 @@
+# Local edition runtime dependencies (Python 3.11+)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+sqlalchemy>=2.0.30
+alembic>=1.13
+pydantic>=2.7
+pydantic-settings>=2.3
+PyJWT>=2.8
+argon2-cffi>=23.1
+python-multipart>=0.0.9
+httpx>=0.27
+pypdf>=4.2
+python-docx>=1.1
+chromadb>=0.5
+email-validator
+# Demo edition extras are in requirements-demo.txt.
+# Note: we deliberately use pypdf (MIT) instead of PyMuPDF (AGPL-3.0) so the
+# public portfolio repo carries no copyleft dependency.

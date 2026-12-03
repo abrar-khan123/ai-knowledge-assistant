@@ -1,0 +1,12 @@
+# Demo edition (single-container build) = local deps + in-process LLM stack.
+-r requirements.txt
+
+# In-process GGUF inference for the demo container (no Ollama sidecar).
+# Prebuilt CPU wheels exist for linux x86_64; otherwise it compiles with cmake.
+llama-cpp-python>=0.2.90
+
+# Real embedding model for the demo container.
+sentence-transformers>=3.0
+
+# Used by scripts/download_models.py to bake pinned weights into the image.
+huggingface_hub>=0.24

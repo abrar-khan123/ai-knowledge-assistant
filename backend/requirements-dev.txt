@@ -1,0 +1,6 @@
+-r requirements.txt
+
+pytest>=8.2
+ruff>=0.5
+# reportlab is NOT required: sample PDFs used by tests are committed in
+# sample_docs/ (regenerate them with scripts/make_sample_docs.py if needed).

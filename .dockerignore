@@ -1,0 +1,17 @@
+# Keep the demo image small and leak-free.
+.git
+.github
+.env
+.env.*
+!.env.example
+**/data/
+**/node_modules/
+**/dist/
+backend/tests/
+frontend/node_modules/
+scripts/setup.sh
+*.md
+!README.md
+upload/
+download/
+agent-ctx/

@@ -1,0 +1,57 @@
+# Secrets and environment
+.env
+.env.local
+*.env
+!.env.example
+
+# Runtime data (databases, vectors, uploads, downloaded models)
+data/
+backend/data/
+**/data/models/
+**/data/uploads/
+**/data/chroma/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# Node
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Playwright
+playwright-report/
+test-results/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Additional sensitive/runtime files
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pem
+*.key
+secrets/
+uploads/*.db
+*.sqlite
+*.sqlite3
+*.log
+*.pem
+*.key
+secrets/
+uploads/

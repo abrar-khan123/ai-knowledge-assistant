@@ -1,0 +1,28 @@
+AURORA SYSTEMS - FIRST WEEK ONBOARDING CHECKLIST
+====================================================
+
+DAY 1 - ACCOUNTS AND ACCESS
+- Confirm your Aurora ID and enable MFA with a hardware key or authenticator app.
+- Sign in to email, calendar, the People Portal and the Aurora Travel Portal.
+- Meet your onboarding buddy and your line manager.
+
+DAY 2 - DEVELOPMENT ENVIRONMENT
+- Request your laptop from IT if not already shipped.
+- Install the managed toolchain: IDE, container runtime and the VPN profile.
+- Clone the starter repositories and run the local test suite once.
+
+DAY 3 - TEAM AND PROCESS
+- Attend the Monday standup and the sprint review.
+- Read the Employee Handbook sections on remote work and leave.
+- Book your mandatory Security Basics training (due within 14 days).
+
+DAY 4 - CUSTOMER CONTEXT
+- Watch the product demo recording for Aurora Insights.
+- Shadow one customer support session.
+
+DAY 5 - REVIEW
+- Confirm with your manager that all Day 1 to Day 4 items are complete.
+- Submit any outstanding expense reports from relocation within 30 days.
+- Sign the code of conduct acknowledgement in the People Portal.
+
+QUESTIONS: people@aurora-systems.example
