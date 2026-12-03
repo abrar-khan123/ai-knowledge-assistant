@@ -22,6 +22,7 @@ jobs:
       - name: Run tests (mock LLM + deterministic embeddings, no downloads)
         working-directory: backend
         env:
+          PYTHONPATH: .
           LLM_BACKEND: mock
           EMBEDDING_BACKEND: deterministic
           MOCK_LLM_DELAY: "0"
@@ -30,6 +31,7 @@ jobs:
       - name: Golden-set gate
         working-directory: backend
         env:
+          PYTHONPATH: .
           LLM_BACKEND: mock
           EMBEDDING_BACKEND: deterministic
         run: pytest tests/test_golden_set.py -q -s
