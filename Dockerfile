@@ -57,17 +57,16 @@ COPY --from=frontend_build /build/dist /app/frontend/dist
 ENV DEMO_MODE=true \
     SERVE_FRONTEND=true \
     HOST=0.0.0.0 \
-    PORT=7860 \
+    PORT=10000 \
     LLM_BACKEND=llamacpp \
     DATA_DIR=/app/data \
     MODELS_DIR=/app/data/models \
     GGUF_PATH=/app/data/models/gguf/${GGUF_FILE} \
     TRUST_PROXY_HEADERS=true
 
-EXPOSE 7860
+EXPOSE 10000
 
-HEALTHCHECK --interval=30s --timeout=10s --start-period=90s --retries=3 \
-  CMD curl -sf http://127.0.0.1:7860/health || exit 1
+CMD ["sh", "-c", "alembic upgrade head && python -m uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-10000} --workers 1"]
 
 # Single uvicorn worker: SQLite allows exactly one writer.
 CMD ["sh", "-c", "alembic upgrade head && python -m uvicorn app.main:app --host 0.0.0.0 --port 7860 --workers 1"]
